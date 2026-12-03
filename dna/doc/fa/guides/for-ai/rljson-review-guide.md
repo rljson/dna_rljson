@@ -52,7 +52,7 @@ found in the LICENSE file in the root of this package.
 
 ## @tests تست‌ها تغییر را ثابت می‌کنند <a id="tests-prove-the-change"></a>
 
-- `pnpm test` سبز، ۱۰۰ درصد در هر فایل لمس‌شده.
+- `pnpm test` و `pnpm run lint` سبز، ۱۰۰ درصد در هر فایل لمس‌شده.
 - تست جدید بدون تغییر شکست می‌خورد: کد منبع را برگردانید، اجرا کنید،
   بازگردانید.
 

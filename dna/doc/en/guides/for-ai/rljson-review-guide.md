@@ -50,7 +50,7 @@ merged on a partial pass.
 
 ## @tests Tests prove the change
 
-- `pnpm test` green, 100 percent on every touched file.
+- `pnpm test` and `pnpm run lint` green, 100 percent on every touched file.
 - The new test fails without the change: revert the source, run, restore.
 
 ## @lines The lines themselves

@@ -82,7 +82,8 @@ first; this adds what is particular to the rljson family.
 
 ## Commands
 
-- `pnpm test` — lint, tests and coverage
+- `pnpm test` — tests and coverage
+- `pnpm run lint` — the linters; not part of `pnpm test`
 - `pnpm run build` — the full build
 - `pnpm updateGoldens` — regenerate the golden files; review the diff, never
   regenerate to make a test pass

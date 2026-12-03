@@ -109,10 +109,10 @@ packages:
     dependency: "direct main"
     description:
       name: dna_clean_code
-      sha256: c0ab3e4a76a0cfe71efeb2210fc64b46ed49fdd347ccf714aa95f879b9e09baf
+      sha256: b921d812836a57802cbd32cdab593b3956a074e4dc340f2975b7fb0d6636cd15
       url: "https://pub.dev"
     source: hosted
-    version: "0.6.0"
+    version: "0.6.1"
   dna_gg:
     dependency: "direct main"
     description:

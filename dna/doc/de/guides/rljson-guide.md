@@ -90,7 +90,8 @@ macht.
 
 ## @commands Befehle <a id="commands"></a>
 
-- `pnpm test` — Lint, Tests und Abdeckung
+- `pnpm test` — Tests und Abdeckung
+- `pnpm run lint` — die Linter; nicht Teil von `pnpm test`
 - `pnpm run build` — der vollständige Build
 - `pnpm updateGoldens` — die Golden Files neu erzeugen; den Diff prüfen, nie
   neu erzeugen, nur damit ein Test besteht

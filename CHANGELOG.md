@@ -4,6 +4,7 @@
 
 ### Changed
 
+- rljson guide and review guide: `pnpm test` runs the tests, `pnpm run lint` the linters
 - Ship the rljson guide (`doc/guides/rljson-guide.md`) and the rljson
   review guide (`doc/guides/for-ai/rljson-review-guide.md`): the rules every
   rljson repo shares, which each repo's `CLAUDE.md` used to repeat

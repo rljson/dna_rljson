@@ -1,6 +1,6 @@
 {
   "name": "@rljson/dna-rljson",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "DNA of all rljson repos: every topic layer in one dependency",
   "keywords": [
     "dna",
@@ -40,7 +40,7 @@
   },
   "dependencies": {
     "@ggdna/dna-blog": "^0.6.0",
-    "@ggdna/dna-clean-code": "^0.6.0",
+    "@ggdna/dna-clean-code": "^0.6.1",
     "@ggdna/dna-gg": "^2.0.0",
     "@ggdna/dna-guides": "^0.4.0",
     "@ggdna/dna-index": "^0.4.0",

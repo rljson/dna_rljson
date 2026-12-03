@@ -89,7 +89,8 @@ found in the LICENSE file in the root of this package.
 
 ## @commands دستورها <a id="commands"></a>
 
-- `pnpm test` — lint، تست‌ها و پوشش
+- `pnpm test` — تست‌ها و پوشش
+- `pnpm run lint` — لینترها؛ بخشی از `pnpm test` نیست
 - `pnpm run build` — بیلد کامل
 - `pnpm updateGoldens` — بازتولید فایل‌های golden؛ diff را بازبینی کنید،
   هرگز فقط برای قبول شدن یک تست بازتولید نکنید

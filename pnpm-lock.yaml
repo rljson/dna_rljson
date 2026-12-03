@@ -4,6 +4,9 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  '@ggdna/dna-clean-code': link:../dna_clean_code
+
 importers:
 
   .:
@@ -12,8 +15,8 @@ importers:
         specifier: ^0.6.0
         version: 0.6.0
       '@ggdna/dna-clean-code':
-        specifier: ^0.6.0
-        version: 0.6.0
+        specifier: link:../dna_clean_code
+        version: link:../dna_clean_code
       '@ggdna/dna-gg':
         specifier: ^2.0.0
         version: 2.0.0
@@ -44,10 +47,6 @@ packages:
 
   '@ggdna/dna-blog@0.6.0':
     resolution: {integrity: sha512-75ZOkOt1A2uxuj6m75sL6wfL7oAERf/TomyJeIlMNtLoWJUeRthOPIHN70I5b/rMlIGDxxtspTo3je2UARevxA==}
-    engines: {node: '>=22'}
-
-  '@ggdna/dna-clean-code@0.6.0':
-    resolution: {integrity: sha512-M+uFJ0gOFtaEKJH8UfL+GOKRj/XBctKAM0+bNWRFwZUqHmqQUP24xPhQ4HzNQ+dKZldU41zi1/5k3hnnHfW3AA==}
     engines: {node: '>=22'}
 
   '@ggdna/dna-gg@2.0.0':
@@ -92,8 +91,6 @@ packages:
 snapshots:
 
   '@ggdna/dna-blog@0.6.0': {}
-
-  '@ggdna/dna-clean-code@0.6.0': {}
 
   '@ggdna/dna-gg@2.0.0':
     dependencies:

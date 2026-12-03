@@ -108,10 +108,9 @@ packages:
   dna_clean_code:
     dependency: "direct main"
     description:
-      name: dna_clean_code
-      sha256: c0ab3e4a76a0cfe71efeb2210fc64b46ed49fdd347ccf714aa95f879b9e09baf
-      url: "https://pub.dev"
-    source: hosted
+      path: "../dna_clean_code"
+      relative: true
+    source: path
     version: "0.6.0"
   dna_gg:
     dependency: "direct main"

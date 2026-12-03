@@ -8,3 +8,5 @@ minimumReleaseAgeExclude:
   - '@ggdna/dna-install@0.5.0'
   - '@ggdna/dna-readme@0.5.0'
   - '@ggdna/dna-translate@0.6.0'
+overrides:
+  "@ggdna\/dna-clean-code": link:../dna_clean_code

@@ -5,7 +5,7 @@
       "name": "base",
       "package": "helix",
       "ecosystem": null,
-      "resolvedVersion": "1.18.0",
+      "resolvedVersion": "1.19.0",
       "via": null,
       "hash": "0x6883da335b415f9d"
     },
@@ -63,7 +63,7 @@
       "ecosystem": "node",
       "resolvedVersion": "0.6.0",
       "via": null,
-      "hash": "0x4b0a9c8a68fd4549"
+      "hash": "0xdc7a51cc34ac59ea"
     },
     {
       "name": "dna-github",
@@ -87,7 +87,7 @@
       "ecosystem": null,
       "resolvedVersion": null,
       "via": null,
-      "hash": "0xd20b601f719ceb06"
+      "hash": "0xd19790b932010e61"
     }
   ],
   "claude": {
@@ -95,7 +95,7 @@
     "claudeMdFromDna": true,
     "blockHash": "0xfaf2b52d19d960be"
   },
-  "baseVersion": "1.18.0",
+  "baseVersion": "1.19.0",
   "baseHash": "0x6883da335b415f9d",
   "configHash": "0x2562db7e07bb77be",
   "gitignoreHash": "0x1b0ee74d5e941279",
@@ -238,7 +238,7 @@
     },
     {
       "path": "doc/de/guides/for-ai/rljson-review-guide.md",
-      "hash": "0xa98a7a36c11be9b5"
+      "hash": "0x22e4990b99c7510e"
     },
     {
       "path": "doc/de/guides/index-guide.md",
@@ -302,7 +302,7 @@
     },
     {
       "path": "doc/de/guides/rljson-guide.md",
-      "hash": "0xf14514025e675d9c"
+      "hash": "0xca9e4717de74ab63"
     },
     {
       "path": "doc/de/guides/setup-github-guide.md",
@@ -314,7 +314,7 @@
     },
     {
       "path": "doc/de/guides/test-guide-typescript.md",
-      "hash": "0xca6ece16794e0ad7"
+      "hash": "0xed5255d1069caec7"
     },
     {
       "path": "doc/de/guides/test-guide.md",
@@ -386,7 +386,7 @@
     },
     {
       "path": "doc/en/guides/for-ai/rljson-review-guide.md",
-      "hash": "0x6220dcb0dac66491"
+      "hash": "0xf762199f18f6aa98"
     },
     {
       "path": "doc/en/guides/index-guide.md",
@@ -450,7 +450,7 @@
     },
     {
       "path": "doc/en/guides/rljson-guide.md",
-      "hash": "0x94bfb877f224a902"
+      "hash": "0xd1cfbc19c88b1dc7"
     },
     {
       "path": "doc/en/guides/setup-github-guide.md",
@@ -462,7 +462,7 @@
     },
     {
       "path": "doc/en/guides/test-guide-typescript.md",
-      "hash": "0x0d8e41f7da94603b"
+      "hash": "0x0aba0a56406c5739"
     },
     {
       "path": "doc/en/guides/test-guide.md",
@@ -538,7 +538,7 @@
     },
     {
       "path": "doc/fa/guides/for-ai/rljson-review-guide.md",
-      "hash": "0x4d7eaf9af5c49033"
+      "hash": "0x807280cfa23d7330"
     },
     {
       "path": "doc/fa/guides/index-guide.md",
@@ -602,7 +602,7 @@
     },
     {
       "path": "doc/fa/guides/rljson-guide.md",
-      "hash": "0xf6802795171e8f96"
+      "hash": "0x98d9f38ef7be34eb"
     },
     {
       "path": "doc/fa/guides/setup-github-guide.md",
@@ -614,7 +614,7 @@
     },
     {
       "path": "doc/fa/guides/test-guide-typescript.md",
-      "hash": "0xc5af048dcbd6a682"
+      "hash": "0x39d817e5e7568598"
     },
     {
       "path": "doc/fa/guides/test-guide.md",

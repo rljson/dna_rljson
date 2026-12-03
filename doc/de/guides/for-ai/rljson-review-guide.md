@@ -53,7 +53,7 @@ gemergt.
 
 ## Tests belegen die Änderung <a id="tests-prove-the-change"></a>
 
-- `pnpm test` grün, 100 Prozent in jeder berührten Datei.
+- `pnpm test` und `pnpm run lint` grün, 100 Prozent in jeder berührten Datei.
 - Der neue Test schlägt ohne die Änderung fehl: Quelle zurücksetzen,
   ausführen, wiederherstellen.
 

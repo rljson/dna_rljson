@@ -9,29 +9,29 @@ importers:
   .:
     dependencies:
       '@ggdna/dna-blog':
-        specifier: ^0.6.0
-        version: 0.6.0
-      '@ggdna/dna-clean-code':
         specifier: ^0.6.1
         version: 0.6.1
+      '@ggdna/dna-clean-code':
+        specifier: ^0.6.3
+        version: 0.6.3
       '@ggdna/dna-gg':
-        specifier: ^2.0.0
-        version: 2.0.0
+        specifier: ^2.4.1
+        version: 2.4.1
       '@ggdna/dna-guides':
-        specifier: ^0.4.0
-        version: 0.4.0
+        specifier: ^0.4.1
+        version: 0.4.1
       '@ggdna/dna-index':
-        specifier: ^0.4.0
-        version: 0.4.0
+        specifier: ^0.4.1
+        version: 0.4.1
       '@ggdna/dna-install':
-        specifier: ^0.5.0
-        version: 0.5.0
+        specifier: ^0.5.1
+        version: 0.5.1
       '@ggdna/dna-readme':
-        specifier: ^0.5.0
-        version: 0.5.0
+        specifier: ^0.5.1
+        version: 0.5.1
       '@ggdna/dna-translate':
-        specifier: ^0.6.0
-        version: 0.6.0
+        specifier: ^0.6.1
+        version: 0.6.1
     devDependencies:
       '@types/node':
         specifier: ^26.6.6
@@ -42,41 +42,41 @@ importers:
 
 packages:
 
-  '@ggdna/dna-blog@0.6.0':
-    resolution: {integrity: sha512-75ZOkOt1A2uxuj6m75sL6wfL7oAERf/TomyJeIlMNtLoWJUeRthOPIHN70I5b/rMlIGDxxtspTo3je2UARevxA==}
-    engines: {node: '>=22'}
-
-  '@ggdna/dna-clean-code@0.6.1':
-    resolution: {integrity: sha512-DMp/oZRT4Ev+BzNf9amQr/E2igjChx6rSAMfkzoK0jtwPTYaZ+/LqNI4h/a3CwUOXGIjq7Q5iliyNTPLPaFPGw==}
+  '@ggdna/dna-blog@0.6.1':
+    resolution: {integrity: sha512-FW9NhoO/EzHT2l7HEWjCaFO22Pu3QSmUe+5RuCxAEULFV6wjhyN+Az0ur0AC85UFRQDfEgYjr14gggmRAiaeGQ==}
     engines: {node: '>=24'}
 
-  '@ggdna/dna-gg@2.0.0':
-    resolution: {integrity: sha512-tSbH7rJTHgL/2y85wUcuzvkx4HVzwiqFLVACFrJ9t59ZcDfZjs37Ze3alszsnmxKJz74sf7cIM4U181li6bBXA==}
+  '@ggdna/dna-clean-code@0.6.3':
+    resolution: {integrity: sha512-QRGMh5llq2zBOG7pcdsaNV+FF8yIq0uf2e3TCrfK99+VaGPNwAWF2zZOQHQSLamwqpEQm/hFPoSsViAd2s/aaw==}
+    engines: {node: '>=24'}
+
+  '@ggdna/dna-gg@2.4.1':
+    resolution: {integrity: sha512-ROT9YFb+Qu5pggzYjkd56vfhwfh2vJuJqauj2fPEzSHNzzrbQWG9pLrabyr+EWl6PLEYCsOrPFJo/BxjMK1GOA==}
     engines: {node: '>=26'}
 
   '@ggdna/dna-github@0.3.0':
     resolution: {integrity: sha512-QzNw45UnVHOeldmRn6X7GwvQhUlbTTO6ABOwGa2uYtwkiJGWhYmL1c+xufCu6Ie8Sdz/Me3ZiZYEN+a3wFD4nA==}
     engines: {node: '>=22'}
 
-  '@ggdna/dna-guides@0.4.0':
-    resolution: {integrity: sha512-2JrZJ7eP5VJIVz4Zl22ZLNeOvvPqlHPkTXTuyAgjNRu2m8yglQwecO5doKbyDAfxWI9CxYvndk+Rs45NAFlgcA==}
-    engines: {node: '>=22'}
+  '@ggdna/dna-guides@0.4.1':
+    resolution: {integrity: sha512-pUJt/SsJ7U3Do9Yr3jjOCn5ut2GiqcAZl4X9++8VbmL+4EmyWadTpU1HaPsEJTS28SbQshO8VS4OPD10EXtCrQ==}
+    engines: {node: '>=24'}
 
-  '@ggdna/dna-index@0.4.0':
-    resolution: {integrity: sha512-uMqVsYBfyepPzb/MmX46+f2G3gGNGDUCy3HOKfSzw6n+JrWsQZ3gO3X1YDb3p6n2GqubedUjs0CHRN+OxnLq1w==}
-    engines: {node: '>=22'}
+  '@ggdna/dna-index@0.4.1':
+    resolution: {integrity: sha512-odfphE+0SOlvFi+rwzaxN16zd0rytblChufUj0LI4dnCivyAtstIDShvzpfrwxr4l3PXGMEOEcwBGFbTSEzkzA==}
+    engines: {node: '>=24'}
 
-  '@ggdna/dna-install@0.5.0':
-    resolution: {integrity: sha512-/lRM1QkjS8e6CKdWEoIiVzRTNq+LrsZBqqpU2j5vf/bKI2f5abQNIqFh27w5/LCPJCKvEPe1T6j+A0JIFmMgVQ==}
-    engines: {node: '>=22'}
+  '@ggdna/dna-install@0.5.1':
+    resolution: {integrity: sha512-WfhKk+pnWHBvYh6Ewsn/dZmQs8sUpaCqJI4dx6qvzkqTDvQA/NArynkyTVi9Po08Cjef3oCnH1P219VlM+gOAg==}
+    engines: {node: '>=24'}
 
-  '@ggdna/dna-readme@0.5.0':
-    resolution: {integrity: sha512-JTIIV3R17vrVLrhOCzZa0X+qWl7eFK28puD0y/r4EJplLgDaOAGBsVgezV/DtjYB+AwVCUdvdPpyh4Zyn/sxww==}
-    engines: {node: '>=22'}
+  '@ggdna/dna-readme@0.5.1':
+    resolution: {integrity: sha512-3ydjpGMxVeUS2lCKAN8mCJ9o/ooYkFaWsktt7Cmm8Y6fRNAY5Swn/Nhd70CQ9X+wHErCAbQGLGv2WbnrEDaZ+g==}
+    engines: {node: '>=24'}
 
-  '@ggdna/dna-translate@0.6.0':
-    resolution: {integrity: sha512-T97boeOVdeI3c/DuqxQhAFRFKVkXaf6uw/zqWdWppfwXaMhIrNY046+y2EjLC5p4dSMruGX1uyioPmRPPX+OOg==}
-    engines: {node: '>=22'}
+  '@ggdna/dna-translate@0.6.1':
+    resolution: {integrity: sha512-mCzMy/VjvsYcRBJx/6u0PPr8lTgBiBQmDb6xl0RY0sjIbLRUE+gtUPeHF9609Lakxal7+W4vLWze7yIOMS2EuQ==}
+    engines: {node: '>=24'}
 
   '@types/node@26.6.6':
     resolution: {integrity: sha512-MzQj+8Kx3XI40OmUAE6Qoh58ZMNstNNMwn2nfd3qWsfe7nDNSqJNzes4njhz6AHwrSHOffSLwXU6yb474Q4aog==}
@@ -91,27 +91,28 @@ packages:
 
 snapshots:
 
-  '@ggdna/dna-blog@0.6.0': {}
+  '@ggdna/dna-blog@0.6.1': {}
 
-  '@ggdna/dna-clean-code@0.6.1': {}
+  '@ggdna/dna-clean-code@0.6.3': {}
 
-  '@ggdna/dna-gg@2.0.0':
+  '@ggdna/dna-gg@2.4.1':
     dependencies:
+      '@ggdna/dna-clean-code': 0.6.3
       '@ggdna/dna-github': 0.3.0
-      '@ggdna/dna-index': 0.4.0
-      '@ggdna/dna-install': 0.5.0
+      '@ggdna/dna-index': 0.4.1
+      '@ggdna/dna-install': 0.5.1
 
   '@ggdna/dna-github@0.3.0': {}
 
-  '@ggdna/dna-guides@0.4.0': {}
+  '@ggdna/dna-guides@0.4.1': {}
 
-  '@ggdna/dna-index@0.4.0': {}
+  '@ggdna/dna-index@0.4.1': {}
 
-  '@ggdna/dna-install@0.5.0': {}
+  '@ggdna/dna-install@0.5.1': {}
 
-  '@ggdna/dna-readme@0.5.0': {}
+  '@ggdna/dna-readme@0.5.1': {}
 
-  '@ggdna/dna-translate@0.6.0': {}
+  '@ggdna/dna-translate@0.6.1': {}
 
   '@types/node@26.6.6':
     dependencies:

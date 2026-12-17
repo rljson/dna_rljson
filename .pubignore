@@ -13,9 +13,11 @@ build
 .gg/publish_state.json
 
 # dna-readme
-/doc/*/guides/
-/doc/*/templates/
+/doc/
 /scripts/
+
+# dna-github
+/doc/*/guides/
 
 # dna-gg
 /CLAUDE.md

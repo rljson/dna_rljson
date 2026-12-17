@@ -261,10 +261,10 @@ packages:
     dependency: "direct dev"
     description:
       name: helix
-      sha256: "46beffb2586fff84a445d706ccf68b32b459273263bd177173045a49459d17ea"
+      sha256: "21ca6620ae2f14c384b134d98ca56b2f589cc7e219b830e49c94a85ef405419a"
       url: "https://pub.dev"
     source: hosted
-    version: "1.18.0"
+    version: "1.19.0"
   http_multi_server:
     dependency: transitive
     description:
